@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>appn form</title>
+    <style> 
+    * {
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #e3f2fd, #ffffff);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #1e3a8a;
+    }
+
+    body > div,
+    body > h1 {
+        width: 100%;
+    }
+
+    body {
+        max-width: 600px;
+        margin: auto;
+    }
+
+    div {
+        margin-bottom: 18px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin-bottom: 6px;
+        font-weight: 600;
+        color: #1f2937;
+    }
+
+    input,
+    select,
+    textarea {
+        padding: 12px 14px;
+        border-radius: 8px;
+        border: 1px solid #cbd5e1;
+        font-size: 14px;
+        transition: all 0.3s ease;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #9ca3af;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: none;
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    select {
+        cursor: pointer;
+        background-color: white;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+
+    p {
+        margin: 10px 0 6px;
+        font-weight: 600;
+        color: #374151;
+    }
+
+    /* Radio buttons spacing */
+    input[type="radio"] {
+        margin-right: 8px;
+        margin-top: 6px;
+    }
+
+    /* Card effect */
+    body {
+        background-color: white;
+        border-radius: 16px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+</style>
+</style>
+
+</head>
+
+<body>
+    <h1>this is basic form </h1>
+    <div>
+        <label for="email">email</label>
+        <input id="email" type="email" placeholder="enter email" required>
+    </div>
+    <div> <label for="name">name</label>
+        <input type="name" id="name" placeholder="enter your name here">
+    </div>
+    <div>
+        <label for="github">github</label>
+        <input type="github" id="github" placeholder="enter ur git hub user">
+    </div>
+    <div> 
+        <label for="password">password</label>
+        <input type="password"id="pass"placeholder="enter valid pas please"required>
+    </div>
+     <div> 
+        <label for="dob">dob</label>
+        <input type="date"id="dob"placeholder="enter date of ur origin"required>
+    </div>
+    <div>
+        <label for="gender">gender</label>
+        <select id="gender" required>
+        <option value=""disabled selected>select gender</option>
+        <option value="Male">male</option>
+        <option value="Female">female</option>
+        <option value="alag prajati">alag prajati</option></select>
+    </div>
+    <div>
+        <label for="kha apply krega">kha apply krega</label>
+        <select id="choose kar">
+            <option value=""disabled selected>choose kar </option>
+            <option value="swe">swe</option>
+            <option value="aiml">aiml</option>
+            <option value="dono">dono</option>
+        </select>
+    </div>
+    <div> 
+        <form action="ye secret field hai"> secret field</form>
+        <select name="secret" id="secret">
+            <option value=""disabled selected>victorias secret</option>
+            <option value="hai kuch">victorias secret</option>
+        </select>
+        <p>select kar kitna bda hai tu</p>
+        <label for="selection hai">select kar</label>
+        <input type="selection hai" type="radio"placeholder="kam">
+        <input type="selection hai" type="radio"placeholder="zyada">
+        <input type="selection hai" type="radio"placeholder="bohot zyaa">
+        <label for="or kuch bakwaas">thodi or bakwaas</label>
+        <textarea  id="or thodi bakwaas" rows="4">chl bta bhai</textarea>
+
+
+    </div>
+
+</body>
+
+</html>

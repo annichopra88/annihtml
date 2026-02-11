@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>me ek table bna rha hu</title>
+    <style> /* Page background */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Table container */
+table {
+    border-collapse: collapse;
+    width: 70%;
+    max-width: 800px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Header */
+th {
+    background: #1e88e5;
+    color: white;
+    padding: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* Cells */
+td {
+    padding: 16px;
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Row hover */
+tr:not(:first-child) {
+    transition: all 0.3s ease;
+}
+
+tr:not(:first-child):hover {
+    background: #e3f2fd;
+    transform: scale(1.01);
+}
+
+/* Zebra stripes */
+tr:nth-child(even):not(:first-child) {
+    background: #f5faff;
+}
+
+</style>
+</head>
+<body>
+    <table> 
+        <tr>
+            <td colspan="3"> hai kuch to </td>
+        </tr>
+        <tr>
+            <th> naam</th>
+            <th> kaam</th>
+            <th>paisa</th>
+        </tr>
+        <tr> 
+            <td> anni</td>
+            <td>aiml and software engineer</td>
+            <td>$100000</td>
+        </tr>
+         <tr> 
+            <td> yash</td>
+            <td>aiml and software engineer</td>
+            <td>$100000</td>
+        </tr>
+       
+    </table>
+</body>
+</html>
